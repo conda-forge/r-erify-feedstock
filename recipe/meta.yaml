@@ -3,7 +3,7 @@
 
 package:
   name: r-erify
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1748051cb4be4da09fdebfa2a019f3b15fad511190171c74ccf781f1340dfb61
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
